@@ -27,8 +27,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: https://github.com/jayatrisatnurkar-boop/blog_card-component
-- Live Site URL: https://jayatrisatnurkar-boop.github.io/blog_card-component/
+- Solution URL: [https://github.com/jayatrisatnurkar-boop/blog_card-component](https://github.com/jayatrisatnurkar-boop/blog_card)
+- Live Site URL: [https://jayatrisatnurkar-boop.github.io/blog_card-component/](https://jayatrisatnurkar-boop.github.io/blog_card/)
 
 ## My process
 
